@@ -22,6 +22,28 @@ Monitor OpenCode sessions via CLI. List active sessions and detect sessions wait
 | Export session | `opencode export <session-id>` |
 | Limit results | `opencode session list --format json -n 10` |
 
+## Usage Examples
+
+**List all sessions:**
+```bash
+opencode session list --format json
+```
+
+**List last 10 sessions:**
+```bash
+opencode session list --format json -n 10
+```
+
+**Check specific session for input:**
+```bash
+opencode export ses_abc123 | jq '.messages[-1].parts[] | select(.type=="text") | .text'
+```
+
+**Remote session listing:**
+```bash
+ssh user@server "opencode session list --format json"
+```
+
 ## Listing Sessions
 
 Execute via bash:
