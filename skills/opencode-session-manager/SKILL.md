@@ -1,9 +1,9 @@
 ---
-name: opencode-session-monitor
+name: opencode-session-manager
 description: Use when monitoring OpenCode sessions, checking session status, or finding sessions that need user input
 ---
 
-# OpenCode Session Monitor
+# OpenCode Session Manager
 
 ## Overview
 
